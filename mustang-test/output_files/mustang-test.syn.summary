@@ -1,0 +1,9 @@
+Synthesis Status : Successful - Sun Jun 21 20:06:50 2026
+Revision Name : mustang-test
+Top-level Entity Name : top
+Family : Arria 10
+Quartus Prime Version : 25.3.0 Build 109 09/24/2025 SC Pro Edition
+Device : 10AX066H2F34E2SG
+Logic utilization estimate (in ALMs) : 2,340 / 251,680 ( < 1 % )
+Total registers : 3574
+Estimated DSP Blocks Post-Merging : 0

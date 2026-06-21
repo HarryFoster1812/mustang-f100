@@ -1,0 +1,109 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 2025  Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and any partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, the Altera Quartus Prime License Agreement,
+# the Altera IP License Agreement, or other applicable license
+# agreement, including, without limitation, that your use is for
+# the sole purpose of programming logic devices manufactured by
+# Altera and sold by Altera or its authorized distributors.  Please
+# refer to the Altera Software License Subscription Agreements 
+# on the Quartus Prime software download page.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus Prime
+# Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+# Date created = 19:01:58  June 20, 2026
+#
+# -------------------------------------------------------------------------- #
+set_global_assignment -name TOP_LEVEL_ENTITY top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 25.3.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "19:01:58  JUNE 20, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "25.3.0 Pro Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_global_assignment -name DEVICE 10AX066H2F34E2SG
+set_global_assignment -name FAMILY "Arria 10"
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 2
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name VERILOG_FILE top.v
+set_global_assignment -name ENABLE_SIGNALTAP ON
+set_global_assignment -name USE_SIGNALTAP_FILE stp2.stp
+set_global_assignment -name SIGNALTAP_FILE stp2.stp
+set_global_assignment -name PRESERVE_FOR_DEBUG_ENABLE ON
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
+set_global_assignment -name BOARD default
+set_global_assignment -name IP_FILE ip/platform_designer/platform_designer_clock_in.ip
+set_global_assignment -name IP_FILE ip/platform_designer/platform_designer_reset_in.ip
+set_global_assignment -name QSYS_FILE platform_designer.qsys
+set_global_assignment -name IP_FILE ip/platform_designer/platform_designer_pcie_a10_hip_0.ip
+set_global_assignment -name IP_FILE ip/pcie_system/pcie_system_clock_in.ip
+set_global_assignment -name IP_FILE ip/pcie_system/pcie_system_reset_in.ip
+set_global_assignment -name QSYS_FILE pcie_system.qsys
+set_global_assignment -name IP_FILE ip/pcie_system/pcie_system_pcie_a10_hip_0.ip
+set_global_assignment -name IP_FILE ip/pcie_system/input_a.ip
+set_global_assignment -name IP_FILE ip/pcie_system/input_b.ip
+set_global_assignment -name IP_FILE ip/pcie_system/result_y.ip
+set_instance_assignment -name IO_STANDARD HCSL -to clk_100mhz -entity top
+set_instance_assignment -name IO_STANDARD "1.8-V" -to perst_n -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[0] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[1] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[2] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[3] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[4] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[5] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[6] -entity top
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to pcie_rx[7] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[0] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[1] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[2] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[3] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[4] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[5] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[6] -entity top
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to pcie_tx[7] -entity top
+set_location_assignment PIN_AB28 -to clk_100mhz -comment IOBANK_1D
+set_location_assignment PIN_AB27 -to "clk_100mhz(n)" -comment IOBANK_1D
+set_location_assignment PIN_AE16 -to perst_n -comment IOBANK_2A
+set_location_assignment PIN_AE30 -to pcie_rx[0] -comment IOBANK_1C
+set_location_assignment PIN_AE29 -to "pcie_rx[0](n)" -comment IOBANK_1C
+set_location_assignment PIN_AD32 -to pcie_rx[1] -comment IOBANK_1C
+set_location_assignment PIN_AD31 -to "pcie_rx[1](n)" -comment IOBANK_1C
+set_location_assignment PIN_AC30 -to pcie_rx[2] -comment IOBANK_1D
+set_location_assignment PIN_AC29 -to "pcie_rx[2](n)" -comment IOBANK_1D
+set_location_assignment PIN_AB32 -to pcie_rx[3] -comment IOBANK_1D
+set_location_assignment PIN_AB31 -to "pcie_rx[3](n)" -comment IOBANK_1D
+set_location_assignment PIN_AA30 -to pcie_rx[4] -comment IOBANK_1D
+set_location_assignment PIN_AA29 -to "pcie_rx[4](n)" -comment IOBANK_1D
+set_location_assignment PIN_Y32 -to pcie_rx[5] -comment IOBANK_1D
+set_location_assignment PIN_Y31 -to "pcie_rx[5](n)" -comment IOBANK_1D
+set_location_assignment PIN_W30 -to pcie_rx[6] -comment IOBANK_1D
+set_location_assignment PIN_W29 -to "pcie_rx[6](n)" -comment IOBANK_1D
+set_location_assignment PIN_V32 -to pcie_rx[7] -comment IOBANK_1D
+set_location_assignment PIN_V31 -to "pcie_rx[7](n)" -comment IOBANK_1D
+set_location_assignment PIN_AN34 -to pcie_tx[0] -comment IOBANK_1C
+set_location_assignment PIN_AN33 -to "pcie_tx[0](n)" -comment IOBANK_1C
+set_location_assignment PIN_AL34 -to pcie_tx[1] -comment IOBANK_1C
+set_location_assignment PIN_AL33 -to "pcie_tx[1](n)" -comment IOBANK_1C
+set_location_assignment PIN_AJ34 -to pcie_tx[2] -comment IOBANK_1D
+set_location_assignment PIN_AJ33 -to "pcie_tx[2](n)" -comment IOBANK_1D
+set_location_assignment PIN_AG34 -to pcie_tx[3] -comment IOBANK_1D
+set_location_assignment PIN_AG33 -to "pcie_tx[3](n)" -comment IOBANK_1D
+set_location_assignment PIN_AE34 -to pcie_tx[4] -comment IOBANK_1D
+set_location_assignment PIN_AE33 -to "pcie_tx[4](n)" -comment IOBANK_1D
+set_location_assignment PIN_AC34 -to pcie_tx[5] -comment IOBANK_1D
+set_location_assignment PIN_AC33 -to "pcie_tx[5](n)" -comment IOBANK_1D
+set_location_assignment PIN_AA34 -to pcie_tx[6] -comment IOBANK_1D
+set_location_assignment PIN_AA33 -to "pcie_tx[6](n)" -comment IOBANK_1D
+set_location_assignment PIN_W34 -to pcie_tx[7] -comment IOBANK_1D
+set_location_assignment PIN_W33 -to "pcie_tx[7](n)" -comment IOBANK_1D

@@ -1,0 +1,173 @@
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TOOL_VERSION "25.3"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TOOL_VENDOR_NAME "Altera Corporation"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TOP_LEVEL_COMPONENT_NAME "altera_pcie_a10_hip"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name OCS_IP_FILE [file join $::quartus(qip_path) "../pcie_system_pcie_a10_hip_0.ip"]
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name OCS_IP_TYPE "altera_pcie_a10_hip"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name OCS_IP_VERSION "20.2.2"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name OCS_IP_HASH "cb4iidi"
+set_global_assignment -library "pcie_system_pcie_a10_hip_0" -name SOPCINFO_FILE [file join $::quartus(qip_path) "pcie_system_pcie_a10_hip_0.sopcinfo"]
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name SLD_INFO "QSYS_NAME pcie_system_pcie_a10_hip_0 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "pcie_system_pcie_a10_hip_0" -name MISC_FILE [file join $::quartus(qip_path) "pcie_system_pcie_a10_hip_0.cmp"]
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TARGETED_DEVICE_FAMILY "Arria 10"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TARGETED_PART_TRAIT "BASE_DEVICE::NIGHTFURY4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_TARGETED_PART_TRAIT "DEVICE::10AX066H2F34E2SG"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_GENERATED_DEVICE_FAMILY "{Arria 10}"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "pcie_system_pcie_a10_hip_0" -name MISC_FILE [file join $::quartus(qip_path) "../pcie_system_pcie_a10_hip_0.ip"]
+
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3hjdnJfbmF0aXZlX2ExMF8xOTEyX3VmMm1xcmE="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DISPLAY_NAME "VHJhbnNjZWl2ZXIgTmF0aXZlIFBIWSBBcnJpYSAxMC9DeWNsb25lIDEwIElQ"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_VERSION "MTkuMS4y"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DESCRIPTION "QXJyaWEgMTAgLyBDeWNsb25lIDEwIFRyYW5zY2VpdmVyIE5hdGl2ZSBQSFku"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_GROUP "SW50ZXJmYWNlIFByb3RvY29scy9UcmFuc2NlaXZlciBQSFk="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cDovL3d3dy5hbHRlcmEuY29tL2xpdGVyYXR1cmUvaGIvYXJyaWEtMTAvdWdfYXJyaWExMF94Y3ZyX3BoeS5wZGY="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly9kb2N1bWVudGF0aW9uLmFsdGVyYS5jb20vIy9saW5rL25pazEzOTg3MDcyMzA0NzIvbmlrMTM5ODcwNjgxMTYwMA=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly9kb2N1bWVudGF0aW9uLmFsdGVyYS5jb20vIy9saW5rL2hjbzE0MjE2OTgwNDIwODcvaGNvMTQyMTY5Nzc3Mjg5NA=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cDovL3d3dy5hbHRlcmEuY29tL2xpdGVyYXR1cmUvaGIvY3ljbG9uZS0xMC91Z19jeWNsb25lMTBfeGN2cl9waHkucGRm"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuYWx0ZXJhLmNvbS9kb2N1bWVudGF0aW9uL2hraTE0ODY1MDc2MDA2MzYuaHRtbCNueGoxNDg2NTA2OTA2MTgw"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3BjaWVfYTEwX2hpcF9hbHRlcmFfeGN2cl9uYXRpdmVfYTEwXzIwMjJfdW83YnVweQ=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DISPLAY_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3BjaWVfYTEwX2hpcF9hbHRlcmFfeGN2cl9uYXRpdmVfYTEwXzIwMjJfdW83YnVweQ=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_VERSION "MjAuMi4y"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_NAME "YWx0ZXJhX3hjdnJfZnBsbF9hMTA="
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DISPLAY_NAME "ZlBMTCBBcnJpYSAxMC9DeWNsb25lIDEwIElQ"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_VERSION "MTkuMS4x"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DESCRIPTION "QXJyaWEgMTAgLyBDeWNsb25lIDEwIEZQTEwu"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_GROUP "SW50ZXJmYWNlIFByb3RvY29scy9UcmFuc2NlaXZlciBQTEw="
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cDovL3d3dy5hbHRlcmEuY29tL2xpdGVyYXR1cmUvaGIvYXJyaWEtMTAvdWdfYXJyaWExMF94Y3ZyX3BoeS5wZGY="
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly9kb2N1bWVudGF0aW9uLmFsdGVyYS5jb20vIy9saW5rL25pazEzOTg3MDcyMzA0NzIvbmlrMTM5ODcwNzAyODE3Nw=="
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly9kb2N1bWVudGF0aW9uLmFsdGVyYS5jb20vIy9saW5rL2hjbzE0MjE2OTgwNDIwODcvaGNvMTQyMTY5Nzc1MDgwNg=="
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cDovL3d3dy5hbHRlcmEuY29tL2xpdGVyYXR1cmUvaGIvY3ljbG9uZS0xMC91Z19jeWNsb25lMTBfeGN2cl9waHkucGRm"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuYWx0ZXJhLmNvbS9kb2N1bWVudGF0aW9uL2hraTE0ODY1MDc2MDA2MzYuaHRtbCNtYmgxNDg2NTA2OTI0OTUy"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3BjaWVfYTEwX2hpcF9hbHRlcmFfeGN2cl9mcGxsX2ExMF8yMDIyX3FuZWJhbXk="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DISPLAY_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3BjaWVfYTEwX2hpcF9hbHRlcmFfeGN2cl9mcGxsX2ExMF8yMDIyX3FuZWJhbXk="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_VERSION "MjAuMi4y"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzBfYWx0ZXJhX3BjaWVfYTEwX2hpcF8yMDIyX2NiNGlpZGk="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DISPLAY_NAME "QXJyaWEgMTAvQ3ljbG9uZSAxMCBIYXJkIElQIGZvciBQQ0kgRXhwcmVzcw=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_VERSION "MjAuMi4y"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DESCRIPTION "QXJyaWEgMTAvQ3ljbG9uZSAxMCBIYXJkIElQIGZvciBQQ0kgRXhwcmVzcw=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_GROUP "SW50ZXJmYWNlIFByb3RvY29scy9QQ0kgRXhwcmVzcw=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTQ1OTkyODM2MDEuaHRtbCNuaWsxNDEwOTA1Mjc4NTE4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL293djE0NjcwNjI1NzM0ODQuaHRtbA=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTUyMzA2MDkwMTEuaHRtbCNuaWsxNDEwOTA1Mjc4NTE4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL3h0cTE0NjcwNzI4ODA2MDYuaHRtbA=="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTUxMzg4NDQxMzcuaHRtbCNuaWsxNDEwOTA1Mjc4NTE4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTUxMzg4NDQxMzcuaHRtbCNuaWsxNDEwOTA1MzEwMzY4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTUxMjM3NjM4MjEuaHRtbCNuaWsxNDEwOTA1Mjc4NTE4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2xibDE0MTUxMjM3NjM4MjEuaHRtbCNsYmwxNDQzMjAyMzg3NDcz"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL3Byb2dyYW1tYWJsZS9kb2N1bWVudGF0aW9uL2hjbzE0MjE2OTc3NTk5OTAuaHRtbCNoY28xNDIxNjk3NzU2NjY4"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_NAME "cGNpZV9zeXN0ZW1fcGNpZV9hMTBfaGlwXzA="
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0" -library "pcie_system_pcie_a10_hip_0" -name IP_COMPONENT_VERSION "MS4w"
+
+set_instance_assignment -entity pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi -library altera_pcie_a10_hip_2022 -name MESSAGE_DISABLE 332088
+
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_resync.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_arbiter.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/twentynm_pcs.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/twentynm_pma.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/twentynm_xcvr_avmm.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/twentynm_xcvr_native.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/altera_xcvr_native_a10_functions_h.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/a10_avmm_h.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_pipe_retry.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_avmm_csr.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_prbs_accum.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_odi_accel.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_rcfg_arb.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SDC_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/altera_xcvr_native_a10_false_paths.sdc"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/altera_xcvr_native_pcie_dfe_params_h.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_mgmt_commands_h.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_mgmt_functions_h.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_mgmt_program.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_mgmt_cpu.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_mgmt_master.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/altera_xcvr_native_pcie_dfe_ip.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SOURCE_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/plain_files.txt"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra.sv"]
+set_global_assignment -library "altera_xcvr_native_a10_1912" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_native_a10_1912/synth/alt_xcvr_native_rcfg_opt_logic_uf2mqra.sv"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_native_a10_2022_uo7bupy.v"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/twentynm_xcvr_avmm.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/alt_xcvr_resync.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/altera_xcvr_fpll_a10.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/a10_avmm_h.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/alt_xcvr_native_avmm_nf.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/alt_xcvr_pll_embedded_debug.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/alt_xcvr_pll_avmm_csr.sv"]
+set_global_assignment -library "altera_xcvr_fpll_a10_1911" -name SOURCE_FILE [file join $::quartus(qip_path) "altera_xcvr_fpll_a10_1911/synth/plain_files.txt"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_altera_xcvr_fpll_a10_2022_qnebamy.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_a10_hip_pllnphy_2022_cb4iidi.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_a10_hip_pipen1b_2022_cb4iidi.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_sc_bitsync.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_reset_delay_sync.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_rs_a10_hip.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/skp_det_g3.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altera_xcvr_functions.sv"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name SOURCE_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/debug/stp/alt_pcie_hip_a10.xml"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name TCL_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/debug/stp/build_stp.tcl"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_tlp_inspector_a10.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_tlp_inspector_cseb_a10.sv"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_tlp_inspector_monitor_a10.sv"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_tlp_inspector_trigger_a10.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_tlp_inspector_pcsig_drive_a10.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_a10_gbfifo.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_a10_scfifo_ext.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcie_scfifo_a10.v"]
+set_instance_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name SDC_ENTITY_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altera_pci_express.sdc"] -no_sdc_promotion 
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpcierd_hip_rs.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_a2p_addrtrans.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_a2p_fixtrans.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_a2p_vartrans.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_app.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_clksync.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_control_register.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_cr_avalon.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_cr_interrupt.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_cr_rp.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_cfg_status.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_cr_mailbox.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_p2a_addrtrans.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_rx.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_rx_cntrl.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_fifo.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_rxm_adapter.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_rx_resp.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_tx.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_tx_cntrl.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_txavl_cntrl.v"]
+set_global_assignment -library "altera_pcie_a10_hip_2022" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_pcie_a10_hip_2022/synth/altpciexpav128_txresp_cntrl.v"]
+set_global_assignment -library "pcie_system_pcie_a10_hip_0" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/pcie_system_pcie_a10_hip_0.v"]
+
+
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_TOOL_NAME "altera_pcie_a10_hip"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_TOOL_VERSION "20.2.2"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_pcie_a10_hip_2022_cb4iidi" -library "altera_pcie_a10_hip_2022" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_TOOL_NAME "altera_xcvr_fpll_a10"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_TOOL_VERSION "19.1.1"
+set_global_assignment -entity "altera_xcvr_fpll_a10" -library "altera_xcvr_fpll_a10_1911" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_TOOL_NAME "altera_xcvr_native_a10"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_TOOL_VERSION "19.1.2"
+set_global_assignment -entity "pcie_system_pcie_a10_hip_0_altera_xcvr_native_a10_1912_uf2mqra" -library "altera_xcvr_native_a10_1912" -name IP_TOOL_ENV "QsysPrimePro"
+

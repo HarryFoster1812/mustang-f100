@@ -1,0 +1,19 @@
+Fitter Status : Successful - Sun Jun 21 20:10:57 2026
+Quartus Prime Version : 25.3.0 Build 109 09/24/2025 SC Pro Edition
+Revision Name : mustang-test
+Top-level Entity Name : top
+Family : Arria 10
+Device : 10AX066H2F34E2SG
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 2,479 / 251,680 ( < 1 % )
+Total registers : 3900
+Total pins : 35 / 604 ( 6 % )
+Total virtual pins : 0
+Total block memory bits : 32,066 / 43,642,880 ( < 1 % )
+Total RAM Blocks : 15 / 2,131 ( < 1 % )
+Total DSP Blocks : 0 / 1,687 ( 0 % )
+Total HSSI RX channels : 8 / 24 ( 33 % )
+Total HSSI TX channels : 8 / 24 ( 33 % )
+Total PLLs : 9 / 64 ( 14 % )

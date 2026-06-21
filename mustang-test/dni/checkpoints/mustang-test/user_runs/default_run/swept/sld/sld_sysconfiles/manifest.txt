@@ -1,0 +1,11 @@
+22 serialization::archive 20 0 1 0 0 11 0 0 0 16 input_a.sopcinfo 0 0 10 text_model 0 0 0 1 1 
+ 16 input_b.sopcinfo 10 text_model 0 1 1 
+ 20 pcie_system.sopcinfo 10 text_model 0 1 1 
+ 29 pcie_system_clock_in.sopcinfo 10 text_model 0 1 1 
+ 35 pcie_system_pcie_a10_hip_0.sopcinfo 10 text_model 0 1 1 
+ 29 pcie_system_reset_in.sopcinfo 10 text_model 0 1 1 
+ 26 platform_designer.sopcinfo 10 text_model 0 1 1 
+ 35 platform_designer_clock_in.sopcinfo 10 text_model 0 1 1 
+ 41 platform_designer_pcie_a10_hip_0.sopcinfo 10 text_model 0 1 1 
+ 35 platform_designer_reset_in.sopcinfo 10 text_model 0 1 1 
+ 17 result_y.sopcinfo 10 text_model 0 1 1 

@@ -1,0 +1,23 @@
+Power Analyzer Status : Successful - Sun Jun 21 19:31:40 2026
+Quartus Prime Version : 25.3.0 Build 109 09/24/2025 SC Pro Edition
+Revision Name : mustang-test
+Top-level Entity Name : top
+Family : Arria 10
+Device : 10AX066H2F34E2SG
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Total On-Chip Power Dissipation : 4920.75 mW
+Transceiver Standby On-Chip Power Dissipation : 816.69 mW
+Transceiver Dynamic On-Chip Power Dissipation : 1337.13 mW
+I/O Standby On-Chip Power Dissipation : 0.04 mW
+I/O Dynamic On-Chip Power Dissipation : 0.00 mW
+Core Dynamic On-Chip Power Dissipation : 121.27 mW
+HPS Standby On-Chip Power Dissipation : 0.00 mW
+HPS Dynamic On-Chip Power Dissipation : 0.00 mW
+Device Static On-Chip Power Dissipation : 2645.62 mW
+High Bandwidth Memory Standby On-Chip Power Dissipation : 0.00 mW
+High Bandwidth Memory Dynamic On-Chip Power Dissipation : 0.00 mW
+Analog/Digital Converter Standby On-Chip Power Dissipation : 0.00 mW
+Analog/Digital Converter Dynamic On-Chip Power Dissipation : 0.00 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

@@ -1,0 +1,15 @@
+module top(
+    input wire config_clk,
+    output wire led0
+);
+
+reg [26:0] counter = 0;
+
+always @(posedge config_clk)
+begin
+    counter <= counter + 1'b1;
+end
+
+assign led0 = counter[26];
+
+endmodule

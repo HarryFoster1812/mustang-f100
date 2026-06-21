@@ -1,0 +1,520 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'u0|pcie_a10_hip_0|wys~CORE_CLK_OUT'
+Slack : 0.225
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|tx_bonding_clocks[0]'
+Slack : 1.493
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|pld_clk'
+Slack : 1.675
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|tx_clk'
+Slack : 3.707
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|tx_clk'
+Slack : 3.709
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|tx_clk'
+Slack : 3.732
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|tx_clk'
+Slack : 4.045
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|tx_clk'
+Slack : 4.159
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|tx_clk'
+Slack : 4.166
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|tx_clk'
+Slack : 4.275
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Setup 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|tx_clk'
+Slack : 4.621
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|wys~CORE_CLK_OUT'
+Slack : 0.018
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|tx_bonding_clocks[0]'
+Slack : 0.075
+TNS   : 0.000
+Corner: Fast 900mV 100C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|pld_clk'
+Slack : 0.077
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|tx_clk'
+Slack : 0.325
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|tx_clk'
+Slack : 0.406
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|tx_clk'
+Slack : 0.411
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|tx_clk'
+Slack : 0.413
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|tx_clk'
+Slack : 0.425
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|tx_clk'
+Slack : 0.442
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|tx_clk'
+Slack : 0.445
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Hold 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|tx_clk'
+Slack : 0.468
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|wys~CORE_CLK_OUT'
+Slack : 1.189
+TNS   : 0.000
+Corner: Slow 900mV 100C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_fref'
+Slack : 13.111
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_fref'
+Slack : 13.648
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_fref'
+Slack : 13.769
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_fref'
+Slack : 13.807
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_fref'
+Slack : 14.031
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_fref'
+Slack : 14.083
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_fref'
+Slack : 14.102
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_pma_clk'
+Slack : 15.470
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_pma_clk'
+Slack : 16.007
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_pma_clk'
+Slack : 16.128
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_pma_clk'
+Slack : 16.166
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_pma_clk'
+Slack : 16.390
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_pma_clk'
+Slack : 16.412
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_pma_clk'
+Slack : 16.442
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_fref'
+Slack : 16.446
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Recovery 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_pma_clk'
+Slack : 16.461
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|wys~CORE_CLK_OUT'
+Slack : 0.185
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_pma_clk'
+Slack : 7.465
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_pma_clk'
+Slack : 7.465
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_pma_clk'
+Slack : 7.701
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_pma_clk'
+Slack : 7.762
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_pma_clk'
+Slack : 7.779
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_pma_clk'
+Slack : 7.855
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_pma_clk'
+Slack : 8.342
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_pma_clk'
+Slack : 8.389
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_fref'
+Slack : 9.489
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_fref'
+Slack : 9.505
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_fref'
+Slack : 9.704
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_fref'
+Slack : 9.748
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_fref'
+Slack : 9.749
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_fref'
+Slack : 9.855
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_fref'
+Slack : 10.309
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Removal 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_fref'
+Slack : 11.077
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|tx_bonding_clocks[0]'
+Slack : 0.579
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_pma_clk'
+Slack : 0.813
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|hip_cmn_clk[0]'
+Slack : 0.879
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|pll_pcie_clk'
+Slack : 0.885
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|wys~CORE_CLK_OUT'
+Slack : 1.498
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|pld_clk'
+Slack : 1.806
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|pma_hclk_by2'
+Slack : 1.837
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|tx_clkout'
+Slack : 3.790
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_clk'
+Slack : 3.826
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|tx_clk'
+Slack : 3.856
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'clk_100mhz'
+Slack : 4.490
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_fref'
+Slack : 4.827
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Minimum Pulse Width 'u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_fref'
+Slack : 4.836
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+------------------------------------------------------------

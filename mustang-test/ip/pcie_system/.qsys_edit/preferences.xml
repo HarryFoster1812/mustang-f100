@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <window width="1268" height="1355" x="1284" y="77" />
+ <generation path="" documentation="0" />
+ <systemtable filter="All Interfaces" />
+ <library
+   expandedCategories="Library/Processors and Peripherals,Project,Library,Library/Interface Protocols/PCI Express/QSYS Example Designs,Library/Basic Functions,Library/Processors and Peripherals/Peripherals,Library/Interface Protocols/PCI Express,Library/Interface Protocols" />
+ <sysinfo autosync="1" />
+</preferences>

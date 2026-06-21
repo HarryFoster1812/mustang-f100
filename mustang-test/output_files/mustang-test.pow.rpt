@@ -1,0 +1,398 @@
+Power Analyzer report for mustang-test
+Sun Jun 21 19:31:41 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Power Analyzer Summary
+  3. Power Savings Summary
+  4. Power Analyzer Settings
+  5. Power Analyzer Messages
+  6. Power Analyzer Generated Files
+  7. Operating Conditions Used
+  8. On-Chip Power Dissipation by Block Type
+  9. Current Drawn per Supply
+ 10. I/O Current Drawn per Supply
+ 11. I/O Current Drawn by Voltage
+ 12. Transceiver Current Drawn per Supply
+ 13. Transceiver Current Drawn by Voltage
+ 14. Confidence Metric Details
+ 15. Signal Activities
+ 16. Power Analyzer INI Usage
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------------------------------------------------------+
+; Power Analyzer Summary                                                                                        ;
++------------------------------------------------------------+--------------------------------------------------+
+; Power Analyzer Status                                      ; Successful - Sun Jun 21 19:31:40 2026            ;
+; Quartus Prime Version                                      ; 25.3.0 Build 109 09/24/2025 SC Pro Edition       ;
+; Revision Name                                              ; mustang-test                                     ;
+; Top-level Entity Name                                      ; top                                              ;
+; Family                                                     ; Arria 10                                         ;
+; Device                                                     ; 10AX066H2F34E2SG                                 ;
+; Timing Models                                              ; Final                                            ;
+; Power Models                                               ; Final                                            ;
+; Device Status                                              ; Final                                            ;
+; Total On-Chip Power Dissipation                            ; 4920.75 mW                                       ;
+; Transceiver Standby On-Chip Power Dissipation              ; 816.69 mW                                        ;
+; Transceiver Dynamic On-Chip Power Dissipation              ; 1337.13 mW                                       ;
+; I/O Standby On-Chip Power Dissipation                      ; 0.04 mW                                          ;
+; I/O Dynamic On-Chip Power Dissipation                      ; 0.00 mW                                          ;
+; Core Dynamic On-Chip Power Dissipation                     ; 121.27 mW                                        ;
+; HPS Standby On-Chip Power Dissipation                      ; 0.00 mW                                          ;
+; HPS Dynamic On-Chip Power Dissipation                      ; 0.00 mW                                          ;
+; Device Static On-Chip Power Dissipation                    ; 2645.62 mW                                       ;
+; High Bandwidth Memory Standby On-Chip Power Dissipation    ; 0.00 mW                                          ;
+; High Bandwidth Memory Dynamic On-Chip Power Dissipation    ; 0.00 mW                                          ;
+; Analog/Digital Converter Standby On-Chip Power Dissipation ; 0.00 mW                                          ;
+; Analog/Digital Converter Dynamic On-Chip Power Dissipation ; 0.00 mW                                          ;
+; Power Estimation Confidence                                ; Low: user provided insufficient toggle rate data ;
++------------------------------------------------------------+--------------------------------------------------+
+
+
++--------------------------------------+
+; Power Savings Summary                ;
++------------------------+-------------+
+; Power Savings Type     ; Power Saved ;
++------------------------+-------------+
+; SmartVID Power Savings ; 0.00 mW     ;
++------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Power Analyzer Settings                                                                                                               ;
++------------------------------------------------------------------+---------------------------------------+----------------------------+
+; Option                                                           ; Setting                               ; Default Value              ;
++------------------------------------------------------------------+---------------------------------------+----------------------------+
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                                    ; On                         ;
+; Enable compact report table                                      ; Off                                   ; Off                        ;
+; Design Assistant include IP blocks                               ; Off                                   ; Off                        ;
+; High fanout net threshold for RAM inference                      ; 15                                    ; 15                         ;
+; Design Assistant limit on reported violations per rule           ; 5000                                  ; 5000                       ;
+; Preset Cooling Solution                                          ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW ;                            ;
+; Board thermal model                                              ; None (CONSERVATIVE)                   ;                            ;
+; Default Power Toggle Rate                                        ; 12.5%                                 ; 12.5%                      ;
+; Default Power Input I/O Toggle Rate                              ; 12.5%                                 ; 12.5%                      ;
+; Use vectorless estimation                                        ; On                                    ; On                         ;
+; Use Input Files                                                  ; Off                                   ; Off                        ;
+; Filter Glitches in VCD File Reader                               ; On                                    ; On                         ;
+; Power Analyzer Report Signal Activity                            ; Off                                   ; Off                        ;
+; Power Analyzer Report Power Dissipation                          ; Off                                   ; Off                        ;
+; Device Power Characteristics                                     ; TYPICAL                               ; TYPICAL                    ;
+; Automatically Compute Junction Temperature                       ; On                                    ; On                         ;
+; Specified Junction Temperature                                   ; 25                                    ; 25                         ;
+; Ambient Temperature                                              ; 50                                    ; 50                         ;
+; Use Custom Cooling Solution                                      ; Off                                   ; Off                        ;
+; Board Temperature                                                ; 25                                    ; 25                         ;
+; Enable HPS                                                       ; Off                                   ; Off                        ;
+; Processor Frequency                                              ; 0.0                                   ; 0.0                        ;
+; SmartVoltage ID                                                  ; Off                                   ; Off                        ;
+; Early Power Estimator Export File                                ; mustang-test_early_pwr.csv            ; mustang-test_early_pwr.csv ;
++------------------------------------------------------------------+---------------------------------------+----------------------------+
+
+
++-------------------------+
+; Power Analyzer Messages ;
++-------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Power Analyzer
+    Info: Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+    Info: Processing started: Sun Jun 21 19:31:30 2026
+    Info: System process ID: 146649
+Info: Command: quartus_pow --read_settings_files=on --write_settings_files=off mustang-test -c mustang-test
+Info (16677): Loading final database.
+Info (16734): Loading "final" snapshot for partition "root_partition".
+Info (16678): Successfully loaded final database: elapsed time is 00:00:03.
+Info (21076): Core supply voltage operating condition is not set. Assuming a default value of '0.9V'.
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity alt_xcvr_resync
+        Info (332166): set regs [get_registers -nowarn *alt_xcvr_resync*sync_r[0]]; if {[llength [query_collection -report -all $regs]] > 0} {set_false_path -to $regs}
+    Info (332165): Entity altpcie_reset_delay_sync
+        Info (332166): set_false_path -from [get_fanins -async *app_rstn_altpcie_reset_delay_sync_altpcie_a10_hip_hwtcl*rs_meta[*]] -to [get_keepers *app_rstn_altpcie_reset_delay_sync_altpcie_a10_hip_hwtcl*rs_meta[*]]
+        Info (332166): set_false_path -from [get_fanins -async *por_sync_altpcie_reset_delay_sync*rs_meta[*]] -to [get_keepers *por_sync_altpcie_reset_delay_sync*rs_meta[*]]
+    Info (332165): Entity altpcie_sc_bitsync
+        Info (332166): set to_keeper_collection [get_keepers -nowarn *pld_clk_in_use_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]]
+        Info (332166): if {[llength [query_collection -report -all $to_keeper_collection]] > 0} { set_multicycle_path -to [get_keepers *pld_clk_in_use_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]] 3 }
+        Info (332166): if {[llength [query_collection -report -all $to_keeper_collection]] > 0} { set_false_path -hold -to [get_keepers *pld_clk_in_use_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]]   }
+        Info (332166): set to_keeper_collection [get_keepers -nowarn *reset_status_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]]
+        Info (332166): if {[llength [query_collection -report -all $to_keeper_collection]] > 0} { set_multicycle_path -to [get_keepers *reset_status_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]] 3 }
+        Info (332166): if {[llength [query_collection -report -all $to_keeper_collection]] > 0} { set_false_path -hold -to [get_keepers *reset_status_altpcie_sc_bitsync*altpcie_sc_bitsync_meta_dff[*]]   }
+Info (19539): Reading the HDL-embedded SDC files elapsed 00:00:00.
+Info (332104): Reading SDC File: 'ip/platform_designer/platform_designer_pcie_a10_hip_0/altera_xcvr_native_a10_1912/synth/altera_xcvr_native_a10_false_paths.sdc'
+Info (18794): Reading SDC File: 'pcie_system/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'u0|rst_controller'
+Info (332104): Reading SDC File: 'ip/pcie_system/pcie_system_pcie_a10_hip_0/altera_xcvr_native_a10_1912/synth/altera_xcvr_native_a10_false_paths.sdc'
+Info (18794): Reading SDC File: 'ip/pcie_system/pcie_system_pcie_a10_hip_0/altera_pcie_a10_hip_2022/synth/altera_pci_express.sdc' for instance: 'u0|pcie_a10_hip_0|pcie_a10_hip_0'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_clock -period 10.000 -waveform {0.000 5.000} -name clk_100mhz clk_100mhz
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys|pll_fixed_clk_central} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|wys~CORE_CLK_OUT} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys|core_clk_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~CORE_CLK_OUTCLKENA0|outclk} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|pld_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys|pld_clk}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|hip_cmn_clk[0]} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pld_pcs_interface.inst_twentynm_hssi_common_pld_pcs_interface|hip_cmn_clk[0]}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pld_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|byte_deserializer_pcs_clk_div_by_4_txclk_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_rx_pcs.inst_twentynm_hssi_8g_rx_pcs|sta_rx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[1]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[1]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|pma_hclk} -divide_by 2 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|pma_hclk_by2} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_common_pcs_pma_interface.inst_twentynm_hssi_common_pcs_pma_interface|sta_pma_hclk_by2}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_fref} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_channel_pll.inst_twentynm_hssi_pma_channel_pll|fref}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[1]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[0]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[0].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_pll.g_pll_g12n.fpll_g1g2xn|fpll_g1g2xn|fpll_refclk_select_inst|refclk} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|pll_pcie_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_pll.g_pll_g12n.fpll_g1g2xn|fpll_g1g2xn|fpll_inst|hclk_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[1]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[1]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[1].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[2]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[2].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pld_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|tx_clkout} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1_out}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[3]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[3].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[0]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[4]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[4].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[5]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[5].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[6]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[6].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_cdr_refclk_select_mux.inst_twentynm_hssi_pma_cdr_refclk_select_mux|ref_iqclk[11]} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|rx_pma_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pma|gen_twentynm_hssi_pma_rx_deser.inst_twentynm_hssi_pma_rx_deser|clkdiv}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|byte_serializer_pcs_clk_div_by_4_reg} -divide_by 4 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|g_xcvr_native_insts[7]|tx_clk} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_xcvr.g_phy_g2x8.phy_g2x8|phy_g2x8|g_xcvr_native_insts[7].twentynm_xcvr_native_inst|twentynm_xcvr_native_inst|inst_twentynm_pcs|gen_twentynm_hssi_8g_tx_pcs.inst_twentynm_hssi_8g_tx_pcs|sta_tx_clk2_by4_1}
+    Info (332110): create_generated_clock -source {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_pll.g_pll_g12n.fpll_g1g2xn|fpll_g1g2xn|fpll_refclk_select_inst|refclk} -multiply_by 5 -duty_cycle 50.00 -name {u0|pcie_a10_hip_0|tx_bonding_clocks[0]} {u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|g_xcvr.altpcie_a10_hip_pllnphy|g_pll.g_pll_g12n.fpll_g1g2xn|fpll_g1g2xn|twentynm_hssi_pma_cgb_master_inst|cpulse_out_bus[0]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Warning (332049): Ignored remove_clock at altera_pci_express.sdc(70): Positional argument <clock_list> with value u0|pcie_a10_hip_0|pcie_a10_hip_0|tx_bonding_clocks[0] could not match any element of the following types: ( clk ) File: /home/harry-foster/playground/Mustang/mustang-test/ip/pcie_system/pcie_system_pcie_a10_hip_0/altera_pcie_a10_hip_2022/synth/altera_pci_express.sdc Line: 70
+    Info (332050): remove_clock      "$inst_prefix|tx_bonding_clocks[0]" File: /home/harry-foster/playground/Mustang/mustang-test/ip/pcie_system/pcie_system_pcie_a10_hip_0/altera_pcie_a10_hip_2022/synth/altera_pci_express.sdc Line: 70
+Info (19449): Reading SDC files elapsed 00:00:00.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (223000): Starting Vectorless Power Activity Estimation
+Info (223001): Completed Vectorless Power Activity Estimation
+Info (218000): Using Advanced I/O Power to simulate I/O buffers with the specified board trace model
+Info (214002): Created Early Power Estimation file "mustang-test_early_pwr.csv"
+Info (215049): Average toggle rate for this design is 5.759 millions of transitions / sec.
+Info (215031): Total on-chip power estimate for the design is 4920.75 mW.
+Info: Quartus Prime Power Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 3904 megabytes
+    Info: Processing ended: Sun Jun 21 19:31:41 2026
+    Info: Elapsed time: 00:00:11
+    Info: System process ID: 146649
+
+
++-----------------------------------------------------------------------+
+; Power Analyzer Generated Files                                        ;
++------------------------------------------+----------------------------+
+; Description                              ; Filename                   ;
++------------------------------------------+----------------------------+
+; Design summary for Early Power Estimator ; mustang-test_early_pwr.csv ;
++------------------------------------------+----------------------------+
+
+
++----------------------------------------------------------+
+; Operating Conditions Used                                ;
++----------------------------------------------+-----------+
+; Setting                                      ; Value     ;
++----------------------------------------------+-----------+
+; Device power characteristics                 ; Typical   ;
+;                                              ;           ;
+; Voltages                                     ;           ;
+;     VCCP                                     ; 0.90 V    ;
+;     VCCPT                                    ; 1.80 V    ;
+;     VCCA_PLL                                 ; 1.80 V    ;
+;     VCC                                      ; 0.90 V    ;
+;     VCCPGM                                   ; 1.80 V    ;
+;     VCCBAT                                   ; 1.80 V    ;
+;     VCCERAM                                  ; 0.90 V    ;
+;     High Speed Differential I/O I/O Standard ; 1.5 V     ;
+;     1.8-V I/O Standard                       ; 1.8 V     ;
+;     Current Mode Logic (CML) I/O Standard    ; 1.5 V     ;
+;     HCSL I/O Standard                        ; 1.5 V     ;
+;                                              ;           ;
+; Auto computed junction temperature           ; 60.3 °C   ;
+;     Ambient temperature                      ; 50.0 °C   ;
+;     Junction-to-Case thermal resistance      ; 0.20 °C/W ;
+;     Case-to-Heat Sink thermal resistance     ; 0.10 °C/W ;
+;     Heat Sink-to-Ambient thermal resistance  ; 1.80 °C/W ;
+;                                              ;           ;
+; Board model used                             ; None      ;
++----------------------------------------------+-----------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; On-Chip Power Dissipation by Block Type                                                                                                            ;
++--------------------+-----------------------------------+-----------------------------+-----------------------------+-------------------------------+
+; Block Type         ; Total On-Chip Power by Block Type ; Block On-Chip Dynamic Power ; Block On-Chip Standby Power ; Routing On-Chip Dynamic Power ;
++--------------------+-----------------------------------+-----------------------------+-----------------------------+-------------------------------+
+; M20K               ; 30.92 mW                          ; 29.48 mW                    ; 0.00 mW                     ; 1.44 mW                       ;
+; PLL                ; 119.64 mW                         ; 111.76 mW                   ; 7.88 mW                     ; 0.01 mW                       ;
+; Combinational cell ; 7.90 mW                           ; 4.18 mW                     ; 0.00 mW                     ; 3.72 mW                       ;
+; Register cell      ; 24.23 mW                          ; 5.62 mW                     ; 0.00 mW                     ; 18.61 mW                      ;
+; IO Analog          ; 0.01 mW                           ; 0.00 mW                     ; 0.01 mW                     ; 0.00 mW                       ;
+; IO Digital         ; 0.03 mW                           ; 0.00 mW                     ; 0.03 mW                     ; 0.00 mW                       ;
+; Transceiver        ; 2035.54 mW                        ; 1225.37 mW                  ; 808.81 mW                   ; 1.35 mW                       ;
+; Clock Network      ; 56.85 mW                          ; 29.30 mW                    ; 0.00 mW                     ; 27.55 mW                      ;
++--------------------+-----------------------------------+-----------------------------+-----------------------------+-------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Current Drawn per Supply                                                                                    ;
++----------------+---------------------+-----------------------+-----------------------+----------------------+
+; Voltage Supply ; Total Current Drawn ; Dynamic Current Drawn ; Standby Current Drawn ; Static Current Drawn ;
++----------------+---------------------+-----------------------+-----------------------+----------------------+
+; VCCP           ; 328.23 mA           ; 144.44 mA             ; 9.46 mA               ; 174.33 mA            ;
+; VCCPT          ; 176.68 mA           ; 0.09 mA               ; 0.01 mA               ; 176.59 mA            ;
+; VCCA_PLL       ; 57.23 mA            ; 0.00 mA               ; 0.00 mA               ; 57.23 mA             ;
+; VCC            ; 2135.12 mA          ; 198.16 mA             ; 92.45 mA              ; 1844.51 mA           ;
+; VCCPGM         ; 0.01 mA             ; 0.00 mA               ; 0.00 mA               ; 0.01 mA              ;
+; VCCBAT         ; 0.07 mA             ; 0.00 mA               ; 0.00 mA               ; 0.07 mA              ;
+; VCCERAM        ; 16.64 mA            ; 3.08 mA               ; 2.27 mA               ; 11.29 mA             ;
++----------------+---------------------+-----------------------+-----------------------+----------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; I/O Current Drawn per Supply                                                                                   ;
++---------+---------+---------------------+-----------------------+-----------------------+----------------------+
+; Supply  ; Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Standby Current Drawn ; Static Current Drawn ;
++---------+---------+---------------------+-----------------------+-----------------------+----------------------+
+; VCCIO2A ; 1.8V    ; 0.10 mA             ; 0.00 mA               ; 0.00 mA               ; 0.10 mA              ;
+; VCCIO2I ; 1.8V    ; 0.15 mA             ; 0.00 mA               ; 0.00 mA               ; 0.15 mA              ;
+; VCCIO2J ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO2K ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO2L ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3A ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3B ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3C ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3D ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3E ; 1.8V    ; 0.05 mA             ; 0.00 mA               ; 0.00 mA               ; 0.05 mA              ;
+; VCCIO3F ; 1.8V    ; 0.15 mA             ; 0.00 mA               ; 0.00 mA               ; 0.15 mA              ;
++---------+---------+---------------------+-----------------------+-----------------------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; I/O Current Drawn by Voltage                                                                         ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+; Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Standby Current Drawn ; Static Current Drawn ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+; 1.8V    ; 0.82 mA             ; 0.00 mA               ; 0.00 mA               ; 0.81 mA              ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Transceiver Current Drawn per Supply                                                                               ;
++-------------+---------+---------------------+-----------------------+-----------------------+----------------------+
+; Supply      ; Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Standby Current Drawn ; Static Current Drawn ;
++-------------+---------+---------------------+-----------------------+-----------------------+----------------------+
+; VCCH_GXBL   ; 1.8V    ; 632.34 mA           ; 342.43 mA             ; 229.91 mA             ; 60.00 mA             ;
+; VCCR_GXBL1C ; 0.95V   ; 231.21 mA           ; 121.02 mA             ; 83.67 mA              ; 26.52 mA             ;
+; VCCR_GXBL1D ; 0.95V   ; 617.98 mA           ; 359.14 mA             ; 233.36 mA             ; 25.48 mA             ;
+; VCCR_GXBL1E ; 0.95V   ; 25.48 mA            ; 0.00 mA               ; 0.00 mA               ; 25.48 mA             ;
+; VCCR_GXBL1F ; 0.95V   ; 128.45 mA           ; 0.00 mA               ; 0.00 mA               ; 128.45 mA            ;
+; VCCT_GXBL1C ; 0.95V   ; 33.30 mA            ; 19.37 mA              ; 1.78 mA               ; 12.16 mA             ;
+; VCCT_GXBL1D ; 0.95V   ; 77.92 mA            ; 59.16 mA              ; 6.60 mA               ; 12.16 mA             ;
+; VCCT_GXBL1E ; 0.95V   ; 12.16 mA            ; 0.00 mA               ; 0.00 mA               ; 12.16 mA             ;
+; VCCT_GXBL1F ; 0.95V   ; 60.78 mA            ; 0.00 mA               ; 0.00 mA               ; 60.78 mA             ;
++-------------+---------+---------------------+-----------------------+-----------------------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Transceiver Current Drawn by Voltage                                                                 ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+; Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Standby Current Drawn ; Static Current Drawn ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+; 0.95V   ; 1187.27 mA          ; 558.69 mA             ; 325.40 mA             ; 303.19 mA            ;
+; 1.8V    ; 632.34 mA           ; 342.43 mA             ; 229.91 mA             ; 60.00 mA             ;
++---------+---------------------+-----------------------+-----------------------+----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Confidence Metric Details                                                                                                                           ;
++----------------------------------------------------------------------------------------+---------------+------------+---------------+---------------+
+; Data Source                                                                            ; Total         ; Pin        ; Registered    ; Combinational ;
++----------------------------------------------------------------------------------------+---------------+------------+---------------+---------------+
+; Simulation (from file)                                                                 ;               ;            ;               ;               ;
+;     -- Number of signals with Toggle Rate from Simulation                              ; 0 (0.0%)      ; 0 (0.0%)   ; 0 (0.0%)      ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Simulation                       ; 0 (0.0%)      ; 0 (0.0%)   ; 0 (0.0%)      ; 0 (0.0%)      ;
+;                                                                                        ;               ;            ;               ;               ;
+; Node, entity or clock assignment                                                       ;               ;            ;               ;               ;
+;     -- Number of signals with Toggle Rate from Node, entity or clock assignment        ; 315 (0.7%)    ; 2 (5.4%)   ; 0 (0.0%)      ; 313 (0.7%)    ;
+;     -- Number of signals with Static Probability from Node, entity or clock assignment ; 315 (0.7%)    ; 2 (5.4%)   ; 0 (0.0%)      ; 313 (0.7%)    ;
+;                                                                                        ;               ;            ;               ;               ;
+; Vectorless estimation                                                                  ;               ;            ;               ;               ;
+;     -- Number of signals with Toggle Rate from Vectorless estimation                   ; 47733 (99.3%) ; 17 (45.9%) ; 4262 (100.0%) ; 43454 (99.3%) ;
+;     -- Number of signals with Zero toggle rate, from Vectorless estimation             ; 609 (1.3%)    ; 16 (43.2%) ; 423 (9.9%)    ; 170 (0.4%)    ;
+;     -- Number of signals with Static Probability from Vectorless estimation            ; 47733 (99.3%) ; 17 (45.9%) ; 4262 (100.0%) ; 43454 (99.3%) ;
+;                                                                                        ;               ;            ;               ;               ;
+; Default assignment                                                                     ;               ;            ;               ;               ;
+;     -- Number of signals with Toggle Rate from Default assignment                      ; 0 (0.0%)      ; 0 (0.0%)   ; 0 (0.0%)      ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Default assignment               ; 18 (0.0%)     ; 18 (48.6%) ; 0 (0.0%)      ; 0 (0.0%)      ;
+;                                                                                        ;               ;            ;               ;               ;
+; Assumed 0                                                                              ;               ;            ;               ;               ;
+;     -- Number of signals with Toggle Rate assumed 0                                    ; 18 (0.0%)     ; 18 (48.6%) ; 0 (0.0%)      ; 0 (0.0%)      ;
++----------------------------------------------------------------------------------------+---------------+------------+---------------+---------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Activities                                                                                                                           ;
++--------+------+---------------------------------------------+-------------------------+--------------------+--------------------------------+
+; Signal ; Type ; Toggle Rate (millions of transitions / sec) ; Toggle Rate Data Source ; Static Probability ; Static Probability Data Source ;
++--------+------+---------------------------------------------+-------------------------+--------------------+--------------------------------+
+(1) The "Signal Activity" Table has been hidden. To show this table, please select the "Write signal activities to report file" option under "Power Analyzer Settings".
+
+
++----------------------------------------------------+
+; Power Analyzer INI Usage                           ;
++--------------------------------------------+-------+
+; Option                                     ; Usage ;
++--------------------------------------------+-------+
+;                                            ;       ;
+; Internally Set INI's:                      ;       ;
+; pti_enable_slew_dependent_delay_estimation ; off   ;
+; pti_use_irice_for_routing                  ; off   ;
+; qspc_exp_ramp_percent                      ; 0     ;
+; qspc_nldm_max_step_size                    ; 10.0  ;
++--------------------------------------------+-------+
+
+

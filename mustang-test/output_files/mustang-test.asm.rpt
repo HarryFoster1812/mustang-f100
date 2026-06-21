@@ -1,0 +1,138 @@
+Assembler report for mustang-test
+Sun Jun 21 20:11:33 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Assembler Summary
+  3. Assembler Settings
+  4. Parallel Compilation
+  5. Assembler Messages
+  6. Assembler Encrypted IP Cores Summary
+  7. Assembler Generated Files
+  8. Assembler Device Options: mustang-test.sof
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------+
+; Assembler Summary                                             ;
++-----------------------+---------------------------------------+
+; Assembler Status      ; Successful - Sun Jun 21 20:11:33 2026 ;
+; Revision Name         ; mustang-test                          ;
+; Top-level Entity Name ; top                                   ;
+; Family                ; Arria 10                              ;
+; Device                ; 10AX066H2F34E2SG                      ;
+; Timing Models         ; Final                                 ;
+; Power Models          ; Final                                 ;
+; Device Status         ; Final                                 ;
++-----------------------+---------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------+
+; Assembler Settings                                                                                 ;
++------------------------------------------------------------------+----------------+----------------+
+; Option                                                           ; Setting        ; Default Value  ;
++------------------------------------------------------------------+----------------+----------------+
+; Enable parallel Assembler and Timing Analyzer during compilation ; On             ; On             ;
+; Enable compact report table                                      ; Off            ; Off            ;
+; Design Assistant include IP blocks                               ; Off            ; Off            ;
+; High fanout net threshold for RAM inference                      ; 15             ; 15             ;
+; Design Assistant limit on reported violations per rule           ; 5000           ; 5000           ;
+; Generate compressed bitstreams                                   ; On             ; On             ;
+; Auto user code                                                   ; On             ; On             ;
+; Configuration device                                             ; Auto           ; Auto           ;
+; Voltage output format                                            ; Auto discovery ; Auto discovery ;
+; Translated voltage value unit                                    ; Volts          ; Volts          ;
+; Configuration device auto user code                              ; Off            ; Off            ;
+; Generate Partial Reconfiguration Raw Binary File (.rbf)          ; Off            ; Off            ;
+; Release clears before tri-states                                 ; Off            ; Off            ;
+; Auto-restart configuration after error                           ; On             ; On             ;
+; Enable OCT_DONE                                                  ; Off            ; Off            ;
+; Enable autonomous PCIe HIP mode                                  ; Off            ; Off            ;
+; Generate programming files                                       ; Off            ; Off            ;
+; Enables the HPS early release of HPS IO                          ; Off            ; Off            ;
++------------------------------------------------------------------+----------------+----------------+
+
+
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 8      ;
+; Maximum allowed            ; 8      ;
++----------------------------+--------+
+
+
++--------------------+
+; Assembler Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+    Info: Processing started: Sun Jun 21 20:11:07 2026
+    Info: System process ID: 175911
+Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off mustang-test -c mustang-test
+Info (16677): Loading final database.
+Info (16734): Loading "final" snapshot for partition "root_partition".
+Info (16678): Successfully loaded final database: elapsed time is 00:00:03.
+Info: Quartus Prime Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 5170 megabytes
+    Info: Processing ended: Sun Jun 21 20:11:33 2026
+    Info: Elapsed time: 00:00:26
+    Info: System process ID: 175911
+
+
++------------------------------------------------+
+; Assembler Encrypted IP Cores Summary           ;
++--------+------------------------+--------------+
+; Vendor ; IP Core Name           ; License Type ;
++--------+------------------------+--------------+
+; Altera ; Signal Tap (6AF7 BCE1) ; Licensed     ;
+; Altera ; Signal Tap (6AF7 BCEC) ; Licensed     ;
++--------+------------------------+--------------+
+
+
++----------------------------------------------------------------------------------+
+; Assembler Generated Files                                                        ;
++----------------------------------------------------------------------------------+
+; File Name                                                                        ;
++----------------------------------------------------------------------------------+
+; /home/harry-foster/playground/Mustang/mustang-test/output_files/mustang-test.sof ;
++----------------------------------------------------------------------------------+
+
+
++----------------------------------------------------+
+; Assembler Device Options: mustang-test.sof         ;
++----------------+-----------------------------------+
+; Option         ; Setting                           ;
++----------------+-----------------------------------+
+; JTAG usercode  ; 0xFFFFFFFF                        ;
+; Checksum       ; 0x1D2235C4                        ;
+; Design hash    ; 35175C675D8C70E70997CFE0D4DBA7B0  ;
++----------------+-----------------------------------+
+
+

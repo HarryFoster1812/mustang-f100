@@ -1,0 +1,47 @@
+IP Generation Report
+Sun Jun 21 19:15:32 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Settings
+  2. IP Summary
+  3. Generation Stages
+
+
+
++-----------------------------------------------+
+; Settings                                      ;
++------------------------+----------------------+
+; Option                 ; Setting              ;
++------------------------+----------------------+
+; IP Regeneration Policy ; Never Regenerate IPs ;
+; Parallel Enabled       ; true                 ;
+; Processes Spawned      ; 4                    ;
++------------------------+----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; IP Summary                                                                                                                     ;
++-------------------------------------------------------------------------------------------------------------+------------------+
+; IP File                                                                                                     ; Elapsed Time (s) ;
++-------------------------------------------------------------------------------------------------------------+------------------+
+; /home/harry-foster/playground/Mustang/mustang-test/ip/platform_designer/platform_designer_pcie_a10_hip_0.ip ; 3.778            ;
+; /home/harry-foster/playground/Mustang/mustang-test/platform_designer.qsys                                   ; 0.766            ;
+; /home/harry-foster/playground/Mustang/mustang-test/ip/platform_designer/platform_designer_clock_in.ip       ; 0.713            ;
+; /home/harry-foster/playground/Mustang/mustang-test/ip/platform_designer/platform_designer_reset_in.ip       ; 0.702            ;
++-------------------------------------------------------------------------------------------------------------+------------------+
+
+
++------------------------------------+
+; Generation Stages                  ;
++-----------------+------------------+
+; Stage           ; Elapsed Time (s) ;
++-----------------+------------------+
+; Qsys Validation ; 0.0              ;
+; Qsys Generation ; 0                ;
++-----------------+------------------+
+
+

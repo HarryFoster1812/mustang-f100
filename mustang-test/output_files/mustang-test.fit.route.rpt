@@ -1,0 +1,257 @@
+Fitter Route Stage Report for mustang-test
+Sun Jun 21 20:10:31 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Nets with Highest Wire Count
+  3. Delay Chain Summary
+  4. Routing Usage Summary
+  5. Route Messages
+  6. Estimated Delay Added for Hold Timing Summary
+  7. Estimated Delay Added for Hold Timing Details
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Nets with Highest Wire Count                                                                               ;
++----------------------------------------------------------------------------+----------------------+--------+
+; Net                                                                        ; Number of Wires Used ; Fanout ;
++----------------------------------------------------------------------------+----------------------+--------+
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|rstn_rr ; 226                  ; 238    ;
++----------------------------------------------------------------------------+----------------------+--------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Delay Chain Summary                                                                                                                                            ;
++---------------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+; Name          ; Pin Type ; Input Delay Chain 0 ; Output Delay Chain ; OE Delay Chain ; IO_12_LANE Input Data Delay Chain ; IO_12_LANE Input Strobe Delay Chain ;
++---------------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+; pcie_tx[0]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[1]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[2]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[3]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[4]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[5]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[6]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[7]    ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_rx[0]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[1]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[2]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[3]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[4]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[5]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[6]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[7]    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; perst_n       ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; clk_100mhz    ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_tx[0](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[1](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[2](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[3](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[4](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[5](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[6](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_tx[7](n) ; Output   ; --                  ; 0                  ; 0              ; --                                ; --                                  ;
+; pcie_rx[0](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[1](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[2](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[3](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[4](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[5](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[6](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; pcie_rx[7](n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
+; clk_100mhz(n) ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
++---------------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+
+
++-------------------------------------------------------------+
+; Routing Usage Summary                                       ;
++------------------------------+------------------------------+
+; Routing Resource Type        ; Usage                        ;
++------------------------------+------------------------------+
+; Block interconnects          ; 12,346 / 2,248,138 ( < 1 % ) ;
+; C27 interconnects            ; 12 / 35,203 ( < 1 % )        ;
+; C4 interconnects             ; 6,271 / 1,597,544 ( < 1 % )  ;
+; Direct links                 ; 3,220 / 2,248,138 ( < 1 % )  ;
+; Global clocks                ; 1 / 32 ( 3 % )               ;
+; Periphery clocks             ; 0 / 739 ( 0 % )              ;
+; R3 interconnects             ; 3,315 / 758,112 ( < 1 % )    ;
+; R32 interconnects            ; 51 / 66,605 ( < 1 % )        ;
+; R32/C27 interconnect drivers ; 55 / 239,816 ( < 1 % )       ;
+; R6 interconnects             ; 4,695 / 1,488,576 ( < 1 % )  ;
+; Regional clock lefts         ; 0 / 16 ( 0 % )               ;
+; Regional clock out bottoms   ; 0 / 16 ( 0 % )               ;
+; Regional clock out tops      ; 0 / 16 ( 0 % )               ;
+; Regional clock rights        ; 0 / 16 ( 0 % )               ;
+; Regional clocks              ; 0 / 16 ( 0 % )               ;
+; Spine buffers                ; 2 / 660 ( < 1 % )            ;
+; Spine clocks                 ; 4 / 990 ( < 1 % )            ;
+; Spine feedthroughs           ; 0 / 736 ( 0 % )              ;
++------------------------------+------------------------------+
+
+
++----------------+
+; Route Messages ;
++----------------+
+Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+    Info: Processing started: Sun Jun 21 20:06:53 2026
+    Info: System process ID: 173117
+Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off mustang-test -c mustang-test
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = mustang-test
+Info: Revision = mustang-test
+Info (22300): Design uses Placement Effort Multiplier = 1.0.
+Info (170193): Fitter routing operations beginning
+Info (170202): The Fitter performed an Auto Fit compilation.  No optimizations were skipped because the design's timing and routability requirements required full optimization.
+Info (25133): Total time spent on timing analysis during Routing is 0.76 seconds.
+Info (16607): Fitter routing operations ending: elapsed time is 00:00:40
+
+
++---------------------------------------------------------------------------------------------+
+; Estimated Delay Added for Hold Timing Summary                                               ;
++------------------------------------+------------------------------------+-------------------+
+; Source Clock(s)                    ; Destination Clock(s)               ; Delay Added in ns ;
++------------------------------------+------------------------------------+-------------------+
+; u0|pcie_a10_hip_0|wys~CORE_CLK_OUT ; u0|pcie_a10_hip_0|wys~CORE_CLK_OUT ; 336.3             ;
+; u0|pcie_a10_hip_0|wys~CORE_CLK_OUT ; u0|pcie_a10_hip_0|pld_clk          ; 48.0              ;
++------------------------------------+------------------------------------+-------------------+
+Note: For more information on problematic transfers, consider running the Fitter again with the Optimize hold timing option (Settings Menu) turned off.
+This will disable optimization of problematic paths and expose them for further analysis using the Timing Analyzer.
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Estimated Delay Added for Hold Timing Details                                                                                                                                                             ;
++----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+-------------------+
+; Source Register                                                                                    ; Destination Register                                                             ; Delay Added in ns ;
++----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+-------------------+
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[70]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.574             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[98]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.550             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[81]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.542             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[61]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.540             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[6]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.534             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[113] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.525             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[30]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.523             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[58]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.503             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[38]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.499             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[91]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.491             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[82]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.489             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[69]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.489             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[87]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.487             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[92]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.485             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[50]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.485             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[80]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.483             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[97]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.479             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[96]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.479             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[54]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.477             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[46]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.469             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[10]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.467             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[33]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.467             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[84]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.463             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[73]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.461             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[117] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.461             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[89]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.455             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[83]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.453             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[86]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.450             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[88]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.450             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[93]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.450             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[44]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.448             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[78]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.446             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[60]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.446             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[43]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.442             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[108] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.440             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[62]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.440             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[32]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.436             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[63]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.436             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[36]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.436             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[76]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.432             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[104] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.430             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[66]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.430             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[21]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.424             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[57]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.424             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[72]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.422             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[23]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.420             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[95]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.418             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[28]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.416             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[39]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.414             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[15]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.412             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[100] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.412             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[77]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.404             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[75]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.402             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[48]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.400             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[37]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.392             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[109] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.390             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[67]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.388             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[9]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.386             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[25]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.386             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[90]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.384             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[68]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.378             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[27]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.373             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[74]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.373             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_empty_out_reg    ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.371             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[53]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.369             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[59]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.365             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[12]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.361             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_sop_out_reg      ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.361             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[7]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.359             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[0]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.359             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[35]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.357             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[24]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.357             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[34]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.351             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[1]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.351             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[26]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.349             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[20]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.347             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[5]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.345             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[11]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.343             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[64]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.343             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[22]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.343             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[106] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.341             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[47]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.339             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[110] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.333             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[79]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.331             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[2]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.327             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[4]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.323             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[14]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.317             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[99]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.315             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[94]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.313             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[102] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.311             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[31]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.311             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[71]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.309             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[3]   ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.305             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[29]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.305             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[65]  ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.300             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[112] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.298             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[123] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.298             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[105] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.296             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|captured_cfg_data_reg[0]        ; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|cfg_busdev[0] ; 0.293             ;
+; u0|pcie_a10_hip_0|pcie_a10_hip_0|g_avmm_128.avmm_128.avalon_bridge|tx|tx_cntrl|tx_tlp_out_reg[111] ; u0|pcie_a10_hip_0|pcie_a10_hip_0|altpcie_a10_hip_pipen1b|wys~pld_clk.reg         ; 0.290             ;
++----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+-------------------+
+Note: This table only shows the top 100 path(s) that have the largest delay added for hold.
+
+
